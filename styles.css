@@ -35,8 +35,8 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  padding: 18px 14px;
+  gap: 0.75rem;
+  padding: 1.125rem 3.8vw;
 }
 
 .demo-notice {
@@ -57,7 +57,7 @@ body {
   width: 100%;
   max-width: 420px;
   background-color: var(--bg-card);
-  border-radius: 22px;
+  border-radius: 1.375rem;
   border: 1px solid var(--border-subtle);
   overflow: hidden;
   box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
@@ -67,7 +67,7 @@ body {
 .card-banner {
   position: relative;
   overflow: hidden;
-  padding: 28px 20px 26px;
+  padding: 1.75rem 1.25rem 1.625rem;
   text-align: center;
   background: linear-gradient(155deg, #4da753 0%, #388f41 48%, #216d2b 100%);
 }
@@ -80,17 +80,17 @@ body {
 }
 
 .banner-shape-left {
-  width: 220px;
-  height: 220px;
-  top: -40px;
-  left: -75px;
+  width: 13.75rem;
+  height: 13.75rem;
+  top: -2.5rem;
+  left: -4.6875rem;
 }
 
 .banner-shape-right {
-  width: 210px;
-  height: 210px;
-  top: -70px;
-  right: -50px;
+  width: 13.125rem;
+  height: 13.125rem;
+  top: -4.375rem;
+  right: -3.125rem;
   background: rgba(255, 255, 255, 0.05);
 }
 
@@ -100,7 +100,7 @@ body {
   font-weight: 600;
   letter-spacing: 0.16em;
   color: rgba(240, 253, 244, 0.9);
-  margin-bottom: 10px;
+  margin-bottom: 0.625rem;
 }
 
 .banner-title {
@@ -109,15 +109,15 @@ body {
   font-weight: 800;
   letter-spacing: 0.03em;
   color: #ffffff;
-  margin-bottom: 18px;
+  margin-bottom: 1.125rem;
 }
 
 .verified-badge {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 8px 24px;
+  gap: 0.625rem;
+  padding: 0.5rem 1.5rem;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.14);
   border: 1px solid rgba(255, 255, 255, 0.28);
@@ -128,8 +128,8 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 22px;
-  height: 22px;
+  width: 1.375rem;
+  height: 1.375rem;
   border-radius: 50%;
   background-color: #4bd263;
   color: #ffffff;
@@ -137,8 +137,8 @@ body {
 }
 
 .verified-icon svg {
-  width: 14px;
-  height: 14px;
+  width: 0.875rem;
+  height: 0.875rem;
 }
 
 .verified-text {
@@ -153,8 +153,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 22px 22px 20px;
+  gap: 0.75rem;
+  padding: 1.375rem 1.375rem 1.25rem;
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -165,7 +165,7 @@ body {
   letter-spacing: 0.09em;
   color: var(--green-label);
   text-transform: uppercase;
-  margin-bottom: 6px;
+  margin-bottom: 0.375rem;
 }
 
 .plate-number {
@@ -178,8 +178,8 @@ body {
 
 .year-badge {
   flex-shrink: 0;
-  padding: 10px 22px;
-  border-radius: 12px;
+  padding: 0.625rem 1.375rem;
+  border-radius: 0.75rem;
   background: linear-gradient(180deg, var(--green-pill-top) 0%, var(--green-pill-bottom) 100%);
   color: #ffffff;
   font-size: 1.15rem;
@@ -192,21 +192,21 @@ body {
 .details-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 18px 20px 22px;
+  gap: 0.75rem;
+  padding: 1.125rem 1.25rem 1.375rem;
 }
 
 .detail-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 0.75rem;
 }
 
 .detail-box {
   background-color: var(--bg-field);
   border: 1px solid var(--border-subtle);
-  border-radius: 13px;
-  padding: 13px 16px;
+  border-radius: 0.8125rem;
+  padding: 0.8125rem 1rem;
 }
 
 .field-value {
@@ -244,13 +244,13 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 14px 22px 18px;
+  padding: 0.875rem 1.375rem 1.125rem;
   border-top: 1px solid var(--border-subtle);
 }
 
 .status-dot {
-  width: 9px;
-  height: 9px;
+  width: 0.5625rem;
+  height: 0.5625rem;
   border-radius: 50%;
   background-color: var(--green-dot);
   box-shadow: 0 0 8px rgba(70, 200, 94, 0.55);
@@ -274,5 +274,26 @@ body {
 
   .detail-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1000px) {
+  html {
+    font-size: clamp(16px, 3.3vw, 32px);
+  }
+
+  .certificate-card {
+    max-width: none;
+  }
+
+  .plate-row,
+  .details-list,
+  .card-footer {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .detail-box {
+    padding: 1rem;
   }
 }
