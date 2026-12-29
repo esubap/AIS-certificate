@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIS Certificate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Ethiopic:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <div class="demo-notice" role="note">
+      DEMO PRACTICE PROJECT — SAMPLE UI ONLY (NOT AN OFFICIAL CERTIFICATE)
+    </div>
+    <article class="certificate-card" aria-label="AIS Certificate Demo">
+      <header class="card-banner">
+        <div class="banner-shape banner-shape-left" aria-hidden="true"></div>
+        <div class="banner-shape banner-shape-right" aria-hidden="true"></div>
+        <p class="banner-subtitle">CERTIFICATE OF INSPECTION</p>
+        <h1 class="banner-title">AIS CERTIFICATE</h1>
+        <div class="verified-badge" role="status">
+          <span class="verified-icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M5.5 10.2L8.4 13.1L14.5 7"
+                stroke="currentColor"
+                stroke-width="2.3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="verified-text">VERIFIED</span>
+        </div>
+      </header>
+
+      <section class="plate-row" aria-label="Plate Number and Year">
+        <div class="plate-info">
+          <span class="field-label">PLATE NUMBER</span>
+          <p class="plate-number">OR-01-32522</p>
+        </div>
+        <div class="year-badge" aria-label="Year 2018">2018</div>
+      </section>
+
+      <section class="details-list" aria-label="Vehicle Inspection Details">
+        <div class="detail-box">
+          <span class="field-label">SERVICE TYPE</span>
+          <p class="field-value ethiopic">ታክሲ</p>
+        </div>
+
+        <div class="detail-grid">
+          <div class="detail-box">
+            <span class="field-label">NO OF SEATS</span>
+            <p class="field-value strong">3</p>
+          </div>
+          <div class="detail-box">
+            <span class="field-label">LOAD VALUE</span>
+            <p class="field-value muted">-</p>
+          </div>
+        </div>
+
+        <div class="detail-box">
+          <span class="field-label">CHASSIS NUMBER</span>
+          <p class="field-value mono">MD2A25BZ8FWF27155</p>
+        </div>
+
+        <div class="detail-box">
+          <span class="field-label">CERTIFICATE NO</span>
+          <p class="field-value mono">AIS-22-22-008000006178</p>
+        </div>
+
+        <div class="detail-box">
+          <span class="field-label">EMISSION STATUS</span>
+          <p class="field-value muted">-</p>
+        </div>
+
+        <div class="detail-box">
+          <span class="field-label">SERVICE ZONE NAME</span>
+          <p class="field-value strong">Adaamaa</p>
+        </div>
+
+        <div class="detail-box">
+          <span class="field-label">INSPECTION CENTER</span>
+          <p class="field-value muted">-</p>
+        </div>
+      </section>
+
+      <footer class="card-footer">
+        <span class="status-dot" aria-label="Active status"></span>
+        <time class="timestamp" datetime="2026-12-29T10:40">29 Dec 2026, 10:40</time>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
